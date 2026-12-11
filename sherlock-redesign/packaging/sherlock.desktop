@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Sherlock
+Comment=Your personal desktop intelligence assistant
+Exec=/opt/sherlock/Sherlock
+Icon=utilities-system-monitor
+Terminal=false
+Categories=Utility;System;
+StartupNotify=false
